@@ -22,6 +22,7 @@ and easier to use for donors, volunteers, and patients and families.
 | Jaydin     | Support Page         |
 | Tebogo     | News and Events Page |
 | Nyiko      | Contact us Page      |
+|Tshepiso    |Terms of use page     |
 
 
 
