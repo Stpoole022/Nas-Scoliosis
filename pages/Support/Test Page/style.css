@@ -13,6 +13,8 @@
   --focus: #3F7077;       /* outline when you tab to something */
   --tint-2: #F2EBF1;
   --progress-fill: #3F7077;
+  --footer-bg: #3B565F;
+  --footer-text: #FFFFFF;
 }
 
 /* Padding stays inside an element's width */
@@ -230,4 +232,27 @@ h3 { font-size: 20px; }
 .question {
     font-size: 16px;
     font-weight: 700;
+}
+
+/* Shared website footer */
+
+.site-footer {
+    padding: 28px 20px;
+    background: var(--footer-bg);
+    color: var(--footer-text);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.site-footer p {
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+.site-footer a {
+    color: var(--footer-text);
+}
+
+.site-footer a:hover {
+    text-decoration: none;
 }
