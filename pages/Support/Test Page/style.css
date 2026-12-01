@@ -281,4 +281,28 @@ h3 { font-size: 20px; }
         font-size: 18px;
     }
 
+    .site-header {
+        padding: 16px 32px;
+    }
+
+    .site-nav ul {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .site-nav a {
+        padding: 8px 4px;
+    }
+
+    .button-row {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .photo-frame img {
+        height: 280px;
+    }
+
 }
