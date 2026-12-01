@@ -256,3 +256,29 @@ h3 { font-size: 20px; }
 .site-footer a:hover {
     text-decoration: none;
 }
+
+/* Tablet responsive layout */
+
+@media (min-width: 640px) {
+
+    .section {
+        padding: 48px 32px;
+    }
+
+    .hero {
+        padding: 48px 32px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    .lead {
+        font-size: 18px;
+    }
+
+}
