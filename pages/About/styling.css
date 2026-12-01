@@ -1,0 +1,115 @@
+/* ===== Colours and dark mode ===== */
+:root{
+  --teal:#6A9FA6; --deep:#3B565F; --pink:#DCA5C4;
+  --ink:#24363c; --muted:#4f666d; --line:#e4ebed; --bg:#ffffff;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--deep:#9CC9D0;--ink:#e6eef0;--muted:#a9bcc1;--line:#2a373c;--bg:#11191c;--bb:#6A9FA6;color-scheme:dark}
+}
+:root[data-theme="dark"]{--deep:#9CC9D0;--ink:#e6eef0;--muted:#a9bcc1;--line:#2a373c;--bg:#11191c;--bb:#6A9FA6;color-scheme:dark}
+
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 "Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,"Times New Roman",serif;font-weight:600;color:var(--deep);line-height:1.2;margin:0 0 .6em}
+h1{font-size:clamp(2.2rem,5.5vw,3.6rem);letter-spacing:-.01em}
+h2{font-size:clamp(1.6rem,3.2vw,2.2rem)}
+h3{font-size:1.2rem;margin-bottom:.35em}
+p{margin:0 0 1em;max-width:62ch}
+a{color:var(--deep)}
+:focus-visible{outline:3px solid var(--deep);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+section{padding:72px 0;border-top:1px solid var(--line)}
+section.first{border-top:0}
+
+.btn{display:inline-block;padding:.8em 1.5em;border-radius:999px;font:700 1rem/1.2 "Nunito Sans",system-ui,sans-serif;text-decoration:none;border:2px solid var(--bb,transparent);cursor:pointer;transition:filter .15s}
+.btn:hover{filter:brightness(.93)}
+.btn-primary{background:#3B565F;color:#fff}
+.btn-teal{background:var(--teal);color:#10252a}
+.btn-pink{background:var(--pink);color:#3a1d2f}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.6em}
+.mode{font:700 .9rem "Nunito Sans",system-ui,sans-serif;color:var(--deep);background:transparent;border:2px solid var(--line);border-radius:999px;padding:.55em 1.1em;cursor:pointer}
+.mode:hover{border-color:var(--teal)}
+
+/* ===== Navbar ===== */
+header{border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px 24px}
+.brand{font:600 1.1rem Fraunces,Georgia,serif;color:var(--deep);text-decoration:none}
+nav ul{display:flex;flex-wrap:wrap;gap:6px 22px;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;color:var(--muted);font-weight:600}
+nav a:hover,nav a[aria-current]{color:var(--deep);text-decoration:underline;text-decoration-color:var(--pink);text-decoration-thickness:3px;text-underline-offset:6px}
+.bar .btn{padding:.6em 1.2em}
+
+/* ===== Hero ===== */
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center}
+.lede{font-size:1.2rem;color:var(--muted)}
+.founders{margin:0}
+.founders .frame{border-radius:28px;overflow:hidden;aspect-ratio:1/1;background:var(--line)}
+.founders img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.18);transform-origin:50% 55%}
+.founders figcaption{margin-top:10px;font-weight:700;color:var(--deep);text-align:center}
+.alt-lang{margin:1.3em 0 0;color:var(--muted);font-size:.95rem}
+
+/* ===== What we do ===== */
+.do{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.do>div{padding:0 28px;border-left:2px solid var(--pink)}
+.do>div:first-child{padding-left:0;border-left:0}
+.do p{margin:0;color:var(--muted)}
+
+/* ===== Mission and vision ===== */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+
+/* ===== Story ===== */
+.story{display:grid;grid-template-columns:1fr 1.7fr;gap:56px}
+.story blockquote{margin:0;font:500 1.5rem/1.4 Fraunces,Georgia,serif;color:var(--deep);border-left:4px solid var(--pink);padding-left:20px;align-self:start}
+.story blockquote cite{display:block;margin-top:.8em;font:600 .95rem "Nunito Sans",sans-serif;color:var(--muted);font-style:normal}
+.xray{margin:28px 0 0;max-width:240px}
+.xray img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid var(--line)}
+.xray figcaption{margin-top:8px;font-size:.9rem;color:var(--muted)}
+
+/* ===== Survey findings ===== */
+.heard{list-style:none;margin:1.2em 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.heard li{padding-top:14px;border-top:3px solid var(--teal);color:var(--muted)}
+.heard strong{display:block;color:var(--deep);font-size:1.05rem;margin-bottom:.2em}
+
+/* ===== Get involved ===== */
+.help{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.help p{color:var(--muted);min-height:3.3em}
+
+/* ===== Languages ===== */
+.langs{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:1.4em}
+.langs h3{padding-top:14px;border-top:3px solid var(--pink)}
+.langs p{color:var(--muted)}
+
+/* ===== Sign-off ===== */
+.sign{text-align:center}
+.sign p{margin-left:auto;margin-right:auto}
+.sign .quote{font:500 1.5rem/1.45 Fraunces,Georgia,serif;color:var(--deep);max-width:34ch}
+
+/* ===== Footer ===== */
+footer{border-top:1px solid var(--line);padding:40px 0 48px;color:var(--muted);font-size:.95rem}
+footer .cols{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
+footer ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 20px}
+footer p{margin:0 0 .4em;max-width:none}
+
+/* ===== Tablet (up to 900px) ===== */
+@media (max-width:900px){
+  nav{order:3;width:100%}
+  section{padding:60px 0}
+  .hero{grid-template-columns:1.2fr 1fr;gap:32px}
+  .story{grid-template-columns:1fr;gap:36px}
+  .do,.heard,.help{grid-template-columns:1fr 1fr;gap:28px 32px}
+  .do>div,.do>div:first-child{padding:0 0 0 18px;border-left:2px solid var(--pink)}
+  .do>div:last-child,.heard li:last-child,.help>div:last-child{grid-column:1/-1}
+  .help p{min-height:0}
+}
+
+/* ===== Phone (up to 600px) ===== */
+@media (max-width:600px){
+  section{padding:52px 0}
+  .hero,.two,.langs{grid-template-columns:1fr;gap:36px}
+  .do,.heard,.help{grid-template-columns:1fr;gap:28px}
+}
